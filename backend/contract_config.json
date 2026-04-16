@@ -1,0 +1,5 @@
+{
+  "contract_address": "0x9ce5319acaEe7B0D04abe40508556b0A934C33A7",
+  "deployer": "0x01221Aef706A8e90f1318ecf8fCC96CEf4d69ce5",
+  "ganache_url": "http://127.0.0.1:7545"
+}

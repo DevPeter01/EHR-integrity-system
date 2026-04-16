@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+bcrypt==3.1.7
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+web3
+cryptography
